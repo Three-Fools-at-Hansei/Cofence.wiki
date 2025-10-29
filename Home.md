@@ -1,0 +1,1 @@
+# [프로젝트 관리(링크)](https://magenta-jay-359.notion.site/2639e67f778680918885c4fc851384a8?v=2669e67f77868099ae86000c99f0e956&source=copy_link)
